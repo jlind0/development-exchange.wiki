@@ -1,5 +1,5 @@
 ## [CMD](http://wiki.cmd.development.exchange) //\\ [Coalition](http://wiki.coalition.development.exchange) //\\ [OPS](http://wiki.ops.development.exchange)
-### [http://wiki.coord.uthought.mplx.development.exchange](http://wiki.coord.uthought.mplx.development.exchange)
+### [http://chat.coord.uthought.mplx.development.exchange](http://chat.coord.uthought.mplx.development.exchange)
 # [development.exchange](http://development.exchange) Wiki
 This provides the overall concept for development.exchange, a Cognitive Warfare effort to transform *.*
 
